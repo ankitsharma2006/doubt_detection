@@ -33,14 +33,28 @@ class ContextualBandit:
 
 class DoubtDetectionSystem:
     def __init__(self, baseline_mode=False):
-        # Mediapipe Setup
-        self.mp_face_mesh = mp.solutions.face_mesh
-        self.face_mesh = self.mp_face_mesh.FaceMesh(
-            max_num_faces=1,
-            refine_landmarks=True,
-            min_detection_confidence=0.5,
-            min_tracking_confidence=0.5
-        )
+        # Mediapipe Tasks API Setup
+        import urllib.request
+        model_path = 'face_landmarker.task'
+        if not os.path.exists(model_path):
+            print("Downloading face_landmarker.task model...")
+            url = 'https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task'
+            urllib.request.urlretrieve(url, model_path)
+            
+        import mediapipe as mp
+        from mediapipe.tasks import python
+        from mediapipe.tasks.python import vision
+        
+        base_options = python.BaseOptions(model_asset_path=model_path)
+        options = vision.FaceLandmarkerOptions(
+            base_options=base_options,
+            output_face_blendshapes=False,
+            output_facial_transformation_matrixes=False,
+            num_faces=1)
+            
+        self.detector = vision.FaceLandmarker.create_from_options(options)
+        self.mp_image = mp.Image
+        self.image_format = mp.ImageFormat.SRGB
         
         # System states
         self.state = "CALIBRATION" 
@@ -134,9 +148,10 @@ class DoubtDetectionSystem:
 
     def process_frame(self, frame):
         rgb_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
-        results = self.face_mesh.process(rgb_frame)
+        mp_image = self.mp_image(image_format=self.image_format, data=rgb_frame)
+        detection_result = self.detector.detect(mp_image)
         
-        if not results.multi_face_landmarks:
+        if not detection_result.face_landmarks:
             cv2.putText(frame, "No Face Detected", (20, 50), cv2.FONT_HERSHEY_SIMPLEX, 1, (0, 0, 255), 2)
             if self.off_task_start is None:
                 self.off_task_start = time.time()
@@ -146,7 +161,7 @@ class DoubtDetectionSystem:
                 self.metrics['off_task_duration'] += time.time() - self.off_task_start
                 self.off_task_start = None
             
-        landmarks = results.multi_face_landmarks[0].landmark
+        landmarks = detection_result.face_landmarks[0]
         features = self.extract_features(landmarks)
         
         if self.state == "CALIBRATION":
