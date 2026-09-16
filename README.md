@@ -38,3 +38,20 @@ The system uses `mediapipe` for dense face mesh and iris tracking to achieve rea
   - `AU4 Active` + `Active Micro-saccades` (High gaze variance) = **Productive Struggle (Deep Focus)**
   - `AU4 Active` + `Spatial Gaze Freezing` (Low gaze variance) = **Unresolved Doubt (Impasse)**
 - Output is displayed directly on the video feed in real-time.
+
+#### Phase 4: Pre-Emptive Cognitive Scaffolding
+- If "Unresolved Doubt" is sustained beyond the `DOUBT_TRIGGER_THRESHOLD`, the system pre-emptively renders a "System Hint" box on the screen.
+- Scaffolding intervenes dynamically before the user progresses into full task abandonment.
+
+#### Phase 5: Adaptive Feedback Loop
+- **Gaze-Gated Habituation Suppression:** The system measures if your gaze intersects with the intervention prompt. It clears the prompt and considers the intervention "engaged" only when looked at.
+- **Contextual Bandit Engine:** Uses an Epsilon-Greedy reinforcement learning loop to choose between interventions (e.g., "Decompose Task", "Conceptual Link", "Take a Breath").
+- **Automatic Modality Rotation:** If you repeatedly disregard a hint type (gaze does not engage for 10s consecutively), the engine forces exploration to rotate the hint modality.
+
+#### Phase 6: Experimental Validation
+- The system automatically compiles a CSV log (`experimental_validation_log.csv`) every session.
+- Logs timestamps, intervention types, bandit rewards, and measures:
+  - **Time-to-re-engagement** (How quickly you looked at the hint).
+  - **Off-task duration** (Time spent with no face detected/drift).
+  - **Help-seeking frequency** (Number of triggered interventions).
+- Includes a toggleable `baseline_mode` to compare standard un-scaffolded performance against active scaffolding metrics.
