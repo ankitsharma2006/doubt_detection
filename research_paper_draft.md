@@ -10,9 +10,12 @@ This paper proposes a highly personalized, phase-wise framework. Instead of trai
 
 ## 3. Methodology & System Architecture
 
+### 3.1 Technical Infrastructure
+The system is built on modern tensor-based inference utilizing the **MediaPipe Tasks Vision API** (v1.0+). To ensure low-latency, real-time performance on standard consumer hardware without requiring dedicated GPUs, the system utilizes the `face_landmarker.task` model running via the TensorFlow Lite XNNPACK delegate for CPU acceleration. This lightweight infrastructure allows the cognitive scaffolding loop to operate continuously in the background of deep-work environments.
+
 ### Phase 1: Per-User Baseline Calibration
 To negate the inherent biases of population-averaged models, the system mandates an individualized calibration session prior to deployment. 
-* **Geometric Feature Extraction:** The system maps 468 facial landmarks to capture resting brow geometry (AU4 base), natural blink rates and eye aspect ratios (AU7/AU43 base), and habitual gaze variance.
+* **Geometric Feature Extraction:** The system maps 478 high-fidelity facial landmarks (including dedicated iris tracking points) via the `FaceLandmarker` API to capture resting brow geometry (AU4 base), natural blink rates and eye aspect ratios (AU7/AU43 base), and habitual gaze variance.
 * **Threshold Derivation:** Over a calibration window (e.g., 5 seconds), the system calculates the mean ($\mu$) and standard deviation ($\sigma$) of these features. Personalized detection thresholds are established, for example: 
   * $\theta_{brow} = \mu_{brow} - 1.2\sigma_{brow}$ 
   * $\theta_{lid} = \mu_{ear} - 2.5\sigma_{ear}$

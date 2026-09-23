@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cognitive Scaffolding Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans min-h-screen p-8">
+
+    <div class="max-w-6xl mx-auto">
+        <header class="mb-8 flex justify-between items-center">
+            <div>
+                <h1 class="text-3xl font-bold text-blue-400">Optical Doubt-Detection Dashboard</h1>
+                <p class="text-gray-400 text-sm mt-1">Real-time Pre-Emptive Cognitive Scaffolding System</p>
+            </div>
+            <div class="flex gap-2">
+                <button onclick="postApi('/api/reset')" class="px-4 py-2 bg-yellow-600 hover:bg-yellow-500 rounded text-sm font-semibold transition shadow">Reset Calibration</button>
+                <button onclick="postApi('/api/toggle_mode')" class="px-4 py-2 bg-purple-600 hover:bg-purple-500 rounded text-sm font-semibold transition shadow">Toggle Mode</button>
+                <a href="/api/download_log" class="px-4 py-2 bg-green-600 hover:bg-green-500 rounded text-sm font-semibold transition shadow inline-block">Download Log (CSV)</a>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Video Feed (2/3 width) -->
+            <div class="lg:col-span-2 bg-gray-800 rounded-xl shadow-lg p-4 border border-gray-700 flex flex-col">
+                <div class="flex justify-between items-center mb-3">
+                    <h2 class="text-lg font-semibold">Live Optical Feed</h2>
+                    <span id="mode-badge" class="px-3 py-1 bg-blue-900 text-blue-300 text-xs font-bold rounded-full border border-blue-500 uppercase tracking-wide">Active Scaffolding</span>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden relative bg-black aspect-video flex items-center justify-center">
+                    <img src="/video_feed" class="w-full h-full object-cover" alt="Video Stream">
+                </div>
+                
+                <div class="mt-4 flex justify-end">
+                    <button onclick="postApi('/api/force_intervention')" class="px-4 py-2 border border-blue-500 text-blue-400 hover:bg-blue-900 rounded text-sm font-semibold transition shadow">Force System Hint (Test Bandit)</button>
+                </div>
+            </div>
+
+            <!-- Telemetry & Metrics (1/3 width) -->
+            <div class="space-y-6">
+                <!-- Status Card -->
+                <div class="bg-gray-800 rounded-xl shadow-lg p-5 border border-gray-700">
+                    <h3 class="text-gray-400 text-sm font-semibold mb-1">Cognitive State</h3>
+                    <div id="state-text" class="text-2xl font-bold text-gray-200">Initializing System...</div>
+                    
+                    <div id="intervention-container" class="mt-4 p-3 bg-blue-900/30 border border-blue-500 rounded-lg hidden">
+                        <h4 class="text-blue-300 text-xs uppercase font-bold tracking-wider mb-1">System Intervention Active</h4>
+                        <p id="intervention-text" class="text-white font-medium"></p>
+                    </div>
+                </div>
+
+                <!-- Action Units -->
+                <div class="bg-gray-800 rounded-xl shadow-lg p-5 border border-gray-700">
+                    <h3 class="text-gray-400 text-sm font-semibold mb-3">Action Units Detected</h3>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">AU4 (Brow Lowerer)</span>
+                            <span id="au4" class="px-2 py-1 rounded text-xs bg-gray-700 text-gray-400 border border-gray-600">Inactive</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">AU7 (Lid Tightener)</span>
+                            <span id="au7" class="px-2 py-1 rounded text-xs bg-gray-700 text-gray-400 border border-gray-600">Inactive</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">AU15 (Lip Depressor)</span>
+                            <span id="au15" class="px-2 py-1 rounded text-xs bg-gray-700 text-gray-400 border border-gray-600">Inactive</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-sm">AU17 (Chin Raiser)</span>
+                            <span id="au17" class="px-2 py-1 rounded text-xs bg-gray-700 text-gray-400 border border-gray-600">Inactive</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Metrics -->
+                <div class="bg-gray-800 rounded-xl shadow-lg p-5 border border-gray-700">
+                    <h3 class="text-gray-400 text-sm font-semibold mb-3">Experimental Metrics</h3>
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <div class="bg-gray-700 p-3 rounded-lg text-center border border-gray-600">
+                            <div class="text-xs text-gray-400 mb-1">Avg Re-engage</div>
+                            <div id="metric-reengage" class="text-xl font-bold">0.0s</div>
+                        </div>
+                        <div class="bg-gray-700 p-3 rounded-lg text-center border border-gray-600">
+                            <div class="text-xs text-gray-400 mb-1">Off-Task Time</div>
+                            <div id="metric-offtask" class="text-xl font-bold">0.0s</div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center p-2 bg-gray-700 rounded mb-2 border border-gray-600">
+                        <span class="text-sm text-gray-300">Help Interventions Sent:</span>
+                        <span id="metric-interventions" class="font-bold text-blue-400">0</span>
+                    </div>
+                    
+                    <div class="flex justify-between items-center p-2 bg-gray-700 rounded border border-gray-600">
+                        <span class="text-sm text-gray-300">Bandit Epsilon (Exploration):</span>
+                        <span id="metric-epsilon" class="font-bold text-purple-400">0.20</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function postApi(endpoint) {
+            try { await fetch(endpoint, { method: 'POST' }); }
+            catch (err) { console.error('API Error:', err); }
+        }
+
+        function updateUI(data) {
+            if(!data.state) return;
+        
+            const stateEl = document.getElementById('state-text');
+            stateEl.innerText = data.state;
+            
+            // Color code state
+            if(data.state.includes("Doubt")) stateEl.className = "text-2xl font-bold text-red-500";
+            else if(data.state.includes("Focus")) stateEl.className = "text-2xl font-bold text-green-400";
+            else if(data.state.includes("Drift") || data.state.includes("No Face")) stateEl.className = "text-2xl font-bold text-orange-400";
+            else if(data.state.includes("Calibrating")) stateEl.className = "text-2xl font-bold text-yellow-400";
+            else stateEl.className = "text-2xl font-bold text-gray-200";
+
+            // Update Mode Badge
+            const modeBadge = document.getElementById('mode-badge');
+            if(data.mode) {
+                modeBadge.innerText = data.mode;
+                if(data.mode.includes("Baseline")) modeBadge.className = "px-3 py-1 bg-gray-700 text-gray-300 text-xs font-bold rounded-full border border-gray-500 uppercase tracking-wide";
+                else modeBadge.className = "px-3 py-1 bg-blue-900 text-blue-300 text-xs font-bold rounded-full border border-blue-500 uppercase tracking-wide";
+            }
+
+            // Intervention
+            const invContainer = document.getElementById('intervention-container');
+            if (data.intervention) {
+                invContainer.classList.remove('hidden');
+                document.getElementById('intervention-text').innerText = data.intervention;
+            } else {
+                invContainer.classList.add('hidden');
+            }
+
+            // Metrics
+            if (data.metrics) {
+                document.getElementById('metric-reengage').innerText = data.metrics.avg_reengage + "s";
+                document.getElementById('metric-offtask').innerText = data.metrics.off_task + "s";
+                document.getElementById('metric-interventions').innerText = data.metrics.help_seeking_freq;
+                document.getElementById('metric-epsilon').innerText = data.metrics.bandit_epsilon.toFixed(2);
+                
+                const setAU = (id, active) => {
+                    const el = document.getElementById(id);
+                    if (active) {
+                        el.className = "px-2 py-1 rounded text-xs bg-red-900/50 text-red-400 border border-red-500/80 font-bold transition-all";
+                        el.innerText = "ACTIVE";
+                    } else {
+                        el.className = "px-2 py-1 rounded text-xs bg-gray-700 text-gray-400 border border-gray-600 transition-all";
+                        el.innerText = "Inactive";
+                    }
+                };
+                
+                setAU('au4', data.metrics.au4_active);
+                setAU('au7', data.metrics.au7_active);
+                setAU('au15', data.metrics.au15_active);
+                setAU('au17', data.metrics.au17_active);
+            }
+        }
+
+        // Poll telemetry every 200ms
+        setInterval(async () => {
+            try {
+                const response = await fetch('/metrics');
+                if(response.ok) {
+                    const data = await response.json();
+                    updateUI(data);
+                }
+            } catch (err) {}
+        }, 200);
+    </script>
+</body>
+</html>
