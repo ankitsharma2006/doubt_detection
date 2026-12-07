@@ -1,7 +1,7 @@
 # Optical Doubt-Detection and Pre-Emptive Cognitive Scaffolding System
-## Implementation: Phases 1 to 3
+## Implementation: Phases 1 to 6
 
-This repository contains the full implementation of the first three phases of the Optical Doubt-Detection system as specified in the development plan.
+This repository implements the full Optical Doubt-Detection pipeline: per-user calibration, real-time optical sensing, doubt vs. deep-focus disambiguation, pre-emptive scaffolding, contextual-bandit feedback, and experimental validation logging (including the research CSV export schema).
 
 ### Requirements
 
@@ -12,10 +12,24 @@ pip install -r requirements.txt
 
 ### Running the System
 
-Execute the main script:
+Start the web dashboard:
 ```bash
-python doubt_detector.py
+python app.py
 ```
+
+Then open the local URL shown in the terminal (typically `http://127.0.0.1:5000`).
+
+### Automatic State Stability
+
+The dashboard reports agreement for the current predicted state across the last 30 analyzed frames. The score is hidden until a full window is available and resets when the face is lost. This gives an automatic indication of prediction flicker, but it is not a measure of correctness or detection accuracy. Accuracy requires comparing predictions with independent ground-truth labels.
+
+### Manual Accuracy Labels
+
+On the dashboard, use **Manual Accuracy Labels** to mark the state you are actually in against the system’s current prediction. Each label is written into the session log (`Predicted_State`, `Actual_State`, `Correct`). **Download Log (CSV)** gives the full participant log (`S1.csv`, `S2.csv`, …); **Download Accuracy CSV** gives the per-participant summary row.
+
+### Research Datasets
+
+The `results_datasets/` folder holds the participant session logs used for the paper (`S1.csv`–`S25.csv`), collected from 25 participants. The corresponding per-participant accuracy table is in `S1-S25__accuracy_summary.csv` at the repo root.
 
 ### Implementation Details
 
@@ -49,8 +63,15 @@ The system uses `mediapipe` for dense face mesh and iris tracking to achieve rea
 - **Automatic Modality Rotation:** If you repeatedly disregard a hint type (gaze does not engage for 10s consecutively), the engine forces exploration to rotate the hint modality.
 
 #### Phase 6: Experimental Validation
-- The system automatically compiles a CSV log (`experimental_validation_log.csv`) every session.
-- Logs timestamps, intervention types, bandit rewards, and measures:
+- The system automatically compiles a session CSV log (`experimental_validation_log.csv`) in the same schema used by the research validation datasets (`results_datasets/S1.csv`–`S25.csv`).
+- Set the **Participant** ID on the dashboard (e.g. `S1`). There are two downloads:
+  - **Download Log (CSV)** — the full per-event session log, saved as `S1.csv`, `S2.csv`, etc. (same row format as the participant result files).
+  - **Download Accuracy CSV** — the participant accuracy summary only (`Session_ID`, `Rows`, `Correct`, `Incorrect`, `Accuracy_Percent`, timestamps), like `S1_accuracy.csv`.
+- Use **Manual Accuracy Labels** on the dashboard to mark the actual state against the current prediction; those labels feed `Actual_State` / `Correct` in the log and the accuracy summary.
+- Each log row stores:
+  - `Timestamp`, `Mode`, `Event`, `Intervention_Type`, `Reward_Score`, `Time_to_Reengage`
+  - `Participant_ID`, `Predicted_State`, `Actual_State`, `Correct`
+- Experimental metrics also include:
   - **Time-to-re-engagement** (How quickly you looked at the hint).
   - **Off-task duration** (Time spent with no face detected/drift).
   - **Help-seeking frequency** (Number of triggered interventions).

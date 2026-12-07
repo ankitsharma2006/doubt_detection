@@ -1,0 +1,74 @@
+Timestamp,Mode,Event,Intervention_Type,Reward_Score,Time_to_Reengage,Participant_ID,Predicted_State,Actual_State,Correct
+2026-10-03 19:12:48,Active Scaffolding,Calibration Completed,,0.19,,S11,Neutral,Neutral,True
+2026-10-03 19:13:05,Active Scaffolding,Mode toggled to Active Scaffolding,,0.49,,S11,Neutral,Neutral,True
+2026-10-03 19:13:13,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,0.49,13.4,S11,Neutral,Neutral,True
+2026-10-03 19:13:17,Active Scaffolding,Forced Intervention Triggered,Hint: Decompose Task,0.02,,S11,Neutral,Neutral,True
+2026-10-03 19:13:23,Baseline,Mode toggled to Baseline,,,,S11,Neutral,Neutral,True
+2026-10-03 19:13:30,Baseline,Intervention Engaged,Hint: Decompose Task,0.29,,S11,Neutral,Neutral,True
+2026-10-03 19:13:32,Baseline,Forced Intervention Triggered,Hint: Conceptual Link,0.5,21.8,S11,Neutral,Neutral,True
+2026-10-03 19:13:37,Baseline,Forced Intervention Triggered,Hint: Take a Breath,0.67,70.8,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:13:40,Baseline,Intervention Engaged,Hint: Decompose Task,0.44,,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:13:44,Active Scaffolding,Mode toggled to Active Scaffolding,,0.84,39.4,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:13:49,Active Scaffolding,Mode toggled to Active Scaffolding,,0.36,,S11,Neutral,Neutral,True
+2026-10-03 19:14:16,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,,,S11,Neutral,Productive Struggle,False
+2026-10-03 19:14:25,Active Scaffolding,Calibration Completed,,,,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:14:30,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,0.58,,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:14:32,Baseline,Mode toggled to Baseline,,0.55,,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:14:40,Baseline,Intervention Engaged,Hint: Conceptual Link,0.49,,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:15:55,Baseline,Intervention Engaged,Hint: Take a Breath,0.63,12.2,S11,Unresolved Doubt,Productive Struggle,False
+2026-10-03 19:16:00,Baseline,Forced Intervention Triggered,Hint: Conceptual Link,,6.2,S11,Productive Struggle,Unresolved Doubt,False
+2026-10-03 19:16:04,Baseline,Intervention Engaged,Hint: Conceptual Link,,,S11,Neutral,Neutral,True
+2026-10-03 19:16:10,Baseline,Mode toggled to Baseline,,0.24,,S11,Neutral,Neutral,True
+2026-10-03 19:16:13,Baseline,Calibration Completed,,,,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:16:25,Baseline,Calibration Reset by User,,0.71,,S11,Neutral,Neutral,True
+2026-10-03 19:16:33,Baseline,Calibration Reset by User,,,,S11,Neutral,Neutral,True
+2026-10-03 19:16:35,Baseline,Mode toggled to Baseline,,,,S11,Neutral,Neutral,True
+2026-10-03 19:16:39,Baseline,Calibration Completed,,,,S11,Neutral,Neutral,True
+2026-10-03 19:16:42,Baseline,Intervention Engaged,Hint: Take a Breath,,,S11,Productive Struggle,Neutral,False
+2026-10-03 19:16:48,Baseline,Calibration Completed,,0.32,,S11,Neutral,Neutral,True
+2026-10-03 19:16:52,Active Scaffolding,Mode toggled to Active Scaffolding,,,,S11,Neutral,Neutral,True
+2026-10-03 19:16:54,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,,9.4,S11,Neutral,Neutral,True
+2026-10-03 19:16:57,Active Scaffolding,Forced Intervention Triggered,Hint: Decompose Task,,,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:17:01,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,,,S11,Neutral,Neutral,True
+2026-10-03 19:17:14,Active Scaffolding,Calibration Reset by User,,,,S11,Neutral,Neutral,True
+2026-10-03 19:17:17,Active Scaffolding,Calibration Completed,,0.37,,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:17:21,Baseline,Mode toggled to Baseline,,0.51,29.6,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:17:30,Baseline,Forced Intervention Triggered,Hint: Decompose Task,0.33,,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:17:32,Baseline,Mode toggled to Baseline,,0.84,13.5,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:17:40,Active Scaffolding,Mode toggled to Active Scaffolding,,0.45,,S11,Neutral,Neutral,True
+2026-10-03 19:17:43,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,0.43,,S11,Neutral,Neutral,True
+2026-10-03 19:17:49,Active Scaffolding,Calibration Completed,,,,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:17:53,Active Scaffolding,Calibration Reset by User,,,,S11,Neutral,Neutral,True
+2026-10-03 19:17:57,Active Scaffolding,Mode toggled to Active Scaffolding,,,,S11,Neutral,Neutral,True
+2026-10-03 19:17:59,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,0.71,23.5,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:18:03,Active Scaffolding,Mode toggled to Active Scaffolding,,0.72,25.4,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:18:04,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,0.29,15.8,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:18:15,Baseline,Mode toggled to Baseline,,0.51,,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:18:18,Baseline,Intervention Engaged,Hint: Conceptual Link,0.35,16.2,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:18:22,Baseline,Mode toggled to Baseline,,0.6,14.2,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:18:37,Active Scaffolding,Mode toggled to Active Scaffolding,,0.56,18.6,S11,Productive Struggle,Productive Struggle,True
+2026-10-03 19:18:57,Active Scaffolding,Forced Intervention Triggered,Hint: Decompose Task,,19.9,S11,Neutral,Neutral,True
+2026-10-03 19:19:04,Active Scaffolding,Forced Intervention Triggered,Hint: Decompose Task,0.44,,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:19:14,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,0.52,,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:19:26,Active Scaffolding,Calibration Completed,,0.43,46.3,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:19:33,Baseline,Mode toggled to Baseline,,0.79,14.6,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:19:40,Baseline,Calibration Completed,,0.19,,S11,Neutral,Neutral,True
+2026-10-03 19:19:45,Baseline,Forced Intervention Triggered,Hint: Take a Breath,0.59,12.3,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:19:47,Baseline,Calibration Completed,,0.28,26.6,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:19:56,Baseline,Calibration Completed,,,,S11,Neutral,Neutral,True
+2026-10-03 19:20:00,Baseline,Calibration Reset by User,,0.3,,S11,Productive Struggle,Neutral,False
+2026-10-03 19:20:10,Baseline,Calibration Completed,,0.4,,S11,Neutral,Neutral,True
+2026-10-03 19:20:36,Baseline,Forced Intervention Triggered,Hint: Decompose Task,0.7,,S11,Neutral,Neutral,True
+2026-10-03 19:20:52,Baseline,Forced Intervention Triggered,Hint: Decompose Task,0.48,,S11,Neutral,Neutral,True
+2026-10-03 19:20:55,Baseline,Forced Intervention Triggered,Hint: Take a Breath,0.33,,S11,Neutral,Neutral,True
+2026-10-03 19:20:59,Baseline,Intervention Engaged,Hint: Conceptual Link,,4.0,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:21:05,Baseline,Intervention Triggered,Hint: Decompose Task,0.19,,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:21:12,Baseline,Mode toggled to Baseline,,0.08,,S11,Unresolved Doubt,Neutral,False
+2026-10-03 19:21:14,Baseline,Forced Intervention Triggered,Hint: Take a Breath,0.56,49.8,S11,Unresolved Doubt,Unresolved Doubt,True
+2026-10-03 19:21:21,Baseline,Calibration Completed,,,30.8,S11,Neutral,Neutral,True
+2026-10-03 19:21:24,Baseline,Forced Intervention Triggered,Hint: Decompose Task,0.38,,S11,Neutral,Neutral,True
+2026-10-03 19:21:27,Baseline,Mode toggled to Baseline,,0.31,,S11,Neutral,Neutral,True
+2026-10-03 19:21:31,Baseline,Mode toggled to Baseline,,0.05,,S11,Neutral,Neutral,True
+2026-10-03 19:21:37,Baseline,Forced Intervention Triggered,Hint: Decompose Task,0.27,,S11,Neutral,Neutral,True
+2026-10-03 19:21:46,Baseline,Calibration Reset by User,,0.07,23.2,S11,Neutral,Neutral,True
+2026-10-03 19:22:22,Baseline,Intervention Engaged,Hint: Conceptual Link,0.46,,S11,Neutral,Neutral,True

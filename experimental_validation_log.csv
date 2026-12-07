@@ -1,36 +1,23 @@
-Timestamp,Mode,Event,Intervention_Type,Reward_Score,Time_to_Reengage,Notes
-2026-09-16 23:13:01,Active Scaffolding,Calibration Completed,N/A,,,
-2026-09-16 23:14:12,Active Scaffolding,Calibration Completed,N/A,,,
-2026-09-16 23:14:46,Active Scaffolding,Calibration Completed,N/A,,,
-2026-09-24 00:15:25,Active Scaffolding,Calibration Completed,N/A,,,
-2026-09-24 00:17:39,Active Scaffolding,Calibration Completed,N/A,,,
-2026-09-24 00:20:20,Baseline,Mode toggled to Baseline,N/A,,,
-2026-09-24 00:20:20,Baseline,Calibration Completed,N/A,,,
-2026-09-24 00:20:22,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
-2026-09-24 00:20:29,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,,,
-2026-09-24 00:20:30,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,9.24,0.76,User looked at hint
-2026-09-24 00:20:32,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,,,
-2026-09-24 00:20:35,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,,,
-2026-09-24 00:20:35,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,9.78,0.22,User looked at hint
-2026-09-24 00:20:39,Active Scaffolding,Calibration Reset by User,N/A,,,
-2026-09-24 00:20:45,Active Scaffolding,Calibration Completed,N/A,,,
-2026-09-24 00:20:47,Active Scaffolding,Calibration Reset by User,N/A,,,
-2026-09-24 00:20:48,Active Scaffolding,Calibration Reset by User,N/A,,,
-2026-09-24 00:20:55,Active Scaffolding,Calibration Completed,N/A,,,
-2026-09-24 00:21:22,Baseline,Mode toggled to Baseline,N/A,,,
-2026-09-24 00:21:23,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
-2026-09-24 00:21:24,Baseline,Mode toggled to Baseline,N/A,,,
-2026-09-24 00:21:27,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
-2026-09-24 00:21:30,Baseline,Mode toggled to Baseline,N/A,,,
-2026-09-24 00:21:37,Baseline,Calibration Reset by User,N/A,,,
-2026-09-24 00:21:44,Baseline,Calibration Completed,N/A,,,
-2026-09-24 00:22:06,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
-2026-09-24 00:22:06,Baseline,Intervention Engaged,Hint: Take a Breath,9.93,0.07,User looked at hint
-2026-09-24 00:22:07,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
-2026-09-24 00:22:08,Baseline,Intervention Engaged,Hint: Take a Breath,9.44,0.56,User looked at hint
-2026-09-24 00:22:09,Baseline,Forced Intervention Triggered,Hint: Decompose Task,,,
-2026-09-24 00:22:15,Baseline,Intervention Engaged,Hint: Decompose Task,4.52,5.48,User looked at hint
-2026-09-24 00:22:16,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
-2026-09-24 00:22:16,Baseline,Intervention Engaged,Hint: Take a Breath,9.87,0.13,User looked at hint
-2026-09-24 00:22:17,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
-2026-09-24 00:22:17,Baseline,Intervention Engaged,Hint: Take a Breath,9.65,0.35,User looked at hint
+Timestamp,Mode,Event,Intervention_Type,Reward_Score,Time_to_Reengage,Participant_ID,Predicted_State,Actual_State,Correct
+2026-12-07 17:47:02,Active Scaffolding,Calibration Completed,,,,S1,Neutral,,
+2026-12-07 17:47:10,Active Scaffolding,Intervention Triggered,Hint: Conceptual Link,,,S1,Unresolved Doubt,,
+2026-12-07 17:47:11,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.15,0.85,S1,Neutral,,
+2026-12-07 17:47:19,Active Scaffolding,Intervention Triggered,Hint: Conceptual Link,,,S1,Unresolved Doubt,,
+2026-12-07 17:47:20,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.04,0.96,S1,Unresolved Doubt,,
+2026-12-07 17:53:15,Active Scaffolding,Calibration Completed,,,,S1,Neutral,,
+2026-12-07 17:53:37,Active Scaffolding,Manual State Label,,,,S1,Neutral,Neutral,True
+2026-12-07 17:53:46,Active Scaffolding,Manual State Label,,,,S1,Neutral,Unresolved Doubt,False
+2026-12-07 17:53:47,Active Scaffolding,Manual State Label,,,,S1,Neutral,Productive Struggle,False
+2026-12-07 17:53:47,Active Scaffolding,Manual State Label,,,,S1,Neutral,Drift / Droop (Off-task),False
+2026-12-07 17:53:48,Active Scaffolding,Manual State Label,,,,S1,Neutral,Neutral,True
+2026-12-07 17:53:49,Active Scaffolding,Manual State Label,,,,S1,Neutral,Neutral,True
+2026-12-07 17:53:50,Active Scaffolding,Manual State Label,,,,S1,Neutral,Neutral,True
+2026-12-07 17:53:50,Active Scaffolding,Manual State Label,,,,S1,Neutral,Neutral,True
+2026-12-07 17:53:51,Active Scaffolding,Manual State Label,,,,S1,Drift / Droop (Off-task),Neutral,False
+2026-12-07 17:53:53,Active Scaffolding,Manual State Label,,,,S1,Unresolved Doubt,Drift / Droop (Off-task),False
+2026-12-07 17:55:08,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,S1,Unresolved Doubt,Drift / Droop (Off-task),False
+2026-12-07 17:55:08,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,9.69,0.31,S1,Unresolved Doubt,Drift / Droop (Off-task),False
+2026-12-07 17:55:36,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,S1,Unresolved Doubt,Drift / Droop (Off-task),False
+2026-12-07 17:55:36,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,9.94,0.06,S1,Unresolved Doubt,Drift / Droop (Off-task),False
+2026-12-07 17:55:39,Active Scaffolding,Intervention Triggered,Hint: Take a Breath,,,S1,Unresolved Doubt,Drift / Droop (Off-task),False
+2026-12-07 17:55:40,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,8.54,1.46,S1,Unresolved Doubt,Drift / Droop (Off-task),False

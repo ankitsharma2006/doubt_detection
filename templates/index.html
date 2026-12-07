@@ -14,12 +14,69 @@
                 <h1 class="text-3xl font-bold text-blue-400">Optical Doubt-Detection Dashboard</h1>
                 <p class="text-gray-400 text-sm mt-1">Real-time Pre-Emptive Cognitive Scaffolding System</p>
             </div>
-            <div class="flex gap-2">
+            <div class="flex flex-wrap items-center gap-2 justify-end">
+                <label class="flex items-center gap-2 text-sm text-gray-300">
+                    <span class="text-xs uppercase tracking-wide text-gray-400">Participant</span>
+                    <input id="participant-id" type="text" value="S1" maxlength="32"
+                           class="w-20 px-2 py-1.5 rounded bg-gray-800 border border-gray-600 text-white text-sm focus:outline-none focus:border-blue-500"
+                           onchange="saveParticipantId()" onblur="saveParticipantId()">
+                </label>
                 <button onclick="postApi('/api/reset')" class="px-4 py-2 bg-yellow-600 hover:bg-yellow-500 rounded text-sm font-semibold transition shadow">Reset Calibration</button>
                 <button onclick="postApi('/api/toggle_mode')" class="px-4 py-2 bg-purple-600 hover:bg-purple-500 rounded text-sm font-semibold transition shadow">Toggle Mode</button>
-                <a href="/api/download_log" class="px-4 py-2 bg-green-600 hover:bg-green-500 rounded text-sm font-semibold transition shadow inline-block">Download Log (CSV)</a>
+                <a id="download-log-btn" href="/api/download_log" class="px-4 py-2 bg-green-600 hover:bg-green-500 rounded text-sm font-semibold transition shadow inline-block">Download Log (CSV)</a>
             </div>
         </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-6">
+            <!-- Keep live confidence and report visible directly above the feed. -->
+            <div class="bg-gray-800 rounded-xl shadow-lg p-4 border border-gray-700">
+                <h3 class="text-gray-200 text-sm font-semibold">Automatic State Stability</h3>
+                <p class="text-xs text-gray-400 mt-1">Consistency across the last 30 analyzed frames, not measured accuracy.</p>
+                <div class="flex items-center gap-3 mt-2">
+                    <div class="relative w-14 h-14 flex-shrink-0">
+                        <svg class="w-14 h-14 transform -rotate-90" viewBox="0 0 36 36">
+                            <path class="text-gray-700" stroke="currentColor" stroke-width="3" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            <path id="stability-ring" class="text-emerald-400" stroke="currentColor" stroke-width="3" fill="none" stroke-dasharray="0, 100" stroke-linecap="round" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                        </svg>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <span id="stability-pct" class="text-sm font-bold text-emerald-400">—</span>
+                        </div>
+                    </div>
+                    <div class="text-sm text-gray-300">
+                        <div>Frames: <span id="stability-samples" class="font-semibold text-white">0 / 30</span></div>
+                        <div class="text-xs text-gray-400 mt-1">Current state consistency</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl shadow-lg p-4 border border-gray-700">
+                <div class="flex flex-wrap justify-between items-center gap-2">
+                    <h3 class="text-gray-200 text-sm font-semibold">Manual Accuracy Labels</h3>
+                    <div class="text-xs text-gray-300">
+                        Labeled: <span id="manual-labeled" class="font-semibold text-white">0</span>
+                        <span class="ml-2">Accuracy: <span id="manual-accuracy">—</span></span>
+                    </div>
+                </div>
+                <p class="text-xs text-gray-400 mt-1">
+                    Tap the state you are actually in. That labels the current prediction for the participant accuracy CSV.
+                </p>
+                <p class="text-xs text-gray-300 mt-2">
+                    System predicted:
+                    <span id="manual-predicted" class="font-semibold text-white">—</span>
+                </p>
+                <div class="grid grid-cols-2 gap-2 mt-3">
+                    <button onclick="submitManualLabel('Neutral')" class="px-2 py-2 bg-gray-700 hover:bg-gray-600 rounded text-xs">Neutral / okay</button>
+                    <button onclick="submitManualLabel('Productive Struggle')" class="px-2 py-2 bg-green-900 hover:bg-green-800 rounded text-xs">Focused, working through it</button>
+                    <button onclick="submitManualLabel('Unresolved Doubt')" class="px-2 py-2 bg-red-900 hover:bg-red-800 rounded text-xs">Stuck / unsure</button>
+                    <button onclick="submitManualLabel('Drift / Droop (Off-task)')" class="px-2 py-2 bg-orange-900 hover:bg-orange-800 rounded text-xs">Distracted / away</button>
+                </div>
+                <button type="button" onclick="downloadAccuracyCsv()" class="mt-3 px-3 py-1.5 bg-blue-700 hover:bg-blue-600 rounded text-xs font-semibold">
+                    Download Accuracy CSV
+                </button>
+                <p id="manual-label-status" class="mt-2 text-xs text-gray-400" aria-live="polite"></p>
+                <p id="manual-label-error" class="hidden mt-2 text-xs text-red-400"></p>
+            </div>
+        </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <!-- Video Feed (2/3 width) -->
@@ -98,18 +155,133 @@
                         <span id="metric-epsilon" class="font-bold text-purple-400">0.20</span>
                     </div>
                 </div>
+
             </div>
         </div>
     </div>
 
     <script>
+        async function submitManualLabel(actual) {
+            const errorEl = document.getElementById('manual-label-error');
+            const statusEl = document.getElementById('manual-label-status');
+            errorEl.classList.add('hidden');
+            statusEl.innerText = 'Saving label…';
+            try {
+                const response = await fetch('/api/accuracy/manual', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ actual })
+                });
+                const result = await response.json();
+                if (!response.ok) throw new Error(result.error || `Request failed (${response.status})`);
+                updateManualAccuracyUI(result.manual_accuracy);
+                statusEl.innerText = `Saved label: ${actual}`;
+            } catch (err) {
+                statusEl.innerText = '';
+                errorEl.innerText = err.message;
+                errorEl.classList.remove('hidden');
+            }
+        }
+
+        function updateManualAccuracyUI(stats) {
+            if (!stats) return;
+            document.getElementById('manual-labeled').innerText = stats.rows ?? 0;
+            document.getElementById('manual-accuracy').innerText =
+                stats.accuracy_pct === null || stats.accuracy_pct === undefined
+                    ? '—'
+                    : `${stats.accuracy_pct}%`;
+            document.getElementById('manual-predicted').innerText =
+                stats.predicted_state || '—';
+        }
+
+        async function downloadAccuracyCsv() {
+            const errorEl = document.getElementById('manual-label-error');
+            const statusEl = document.getElementById('manual-label-status');
+            errorEl.classList.add('hidden');
+            statusEl.innerText = 'Preparing accuracy CSV…';
+            try {
+                const response = await fetch('/api/download_accuracy');
+                if (!response.ok) {
+                    let message = `Request failed (${response.status})`;
+                    try {
+                        const result = await response.json();
+                        if (result.error) message = result.error;
+                    } catch (_) {}
+                    throw new Error(message);
+                }
+                const blob = await response.blob();
+                const disposition = response.headers.get('Content-Disposition') || '';
+                const match = disposition.match(/filename="?([^"]+)"?/);
+                const filename = match ? match[1] : 'accuracy.csv';
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                link.href = url;
+                link.download = filename;
+                document.body.appendChild(link);
+                link.click();
+                link.remove();
+                URL.revokeObjectURL(url);
+                statusEl.innerText = `Downloaded ${filename}`;
+            } catch (err) {
+                statusEl.innerText = '';
+                errorEl.innerText = err.message;
+                errorEl.classList.remove('hidden');
+            }
+        }
+
         async function postApi(endpoint) {
             try { await fetch(endpoint, { method: 'POST' }); }
             catch (err) { console.error('API Error:', err); }
         }
 
+        async function saveParticipantId() {
+            const input = document.getElementById('participant-id');
+            const participantId = (input.value || '').trim() || 'S1';
+            input.value = participantId;
+            try {
+                const response = await fetch('/api/participant', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({ participant_id: participantId })
+                });
+                const result = await response.json();
+                if (!response.ok) throw new Error(result.error || `Request failed (${response.status})`);
+                input.value = result.participant_id;
+                const downloadBtn = document.getElementById('download-log-btn');
+                downloadBtn.download = `${result.participant_id}.csv`;
+            } catch (err) {
+                console.error('Participant ID error:', err);
+            }
+        }
+
         function updateUI(data) {
             if(!data.state) return;
+            updateManualAccuracyUI(data.manual_accuracy);
+            if (data.participant_id) {
+                const input = document.getElementById('participant-id');
+                if (document.activeElement !== input) {
+                    input.value = data.participant_id;
+                }
+            }
+
+            const stability = data.state_stability_pct;
+            const stabilityRing = document.getElementById('stability-ring');
+            const stabilityPct = document.getElementById('stability-pct');
+            const stabilitySamples = document.getElementById('stability-samples');
+            stabilityRing.setAttribute('stroke-dasharray', `${stability ?? 0}, 100`);
+            stabilityPct.innerText = stability === null || stability === undefined
+                ? '—'
+                : `${stability}%`;
+            stabilitySamples.innerText = `${data.stability_samples || 0} / 30`;
+            const stabilityColor = stability === null || stability === undefined
+                ? '#9ca3af'
+                : stability >= 80
+                    ? '#34d399'
+                    : stability >= 50
+                        ? '#facc15'
+                        : '#f87171';
+            stabilityRing.style.color = stabilityColor;
+            stabilityPct.style.color = stabilityColor;
         
             const stateEl = document.getElementById('state-text');
             stateEl.innerText = data.state;
@@ -161,6 +333,7 @@
                 setAU('au15', data.metrics.au15_active);
                 setAU('au17', data.metrics.au17_active);
             }
+
         }
 
         // Poll telemetry every 200ms

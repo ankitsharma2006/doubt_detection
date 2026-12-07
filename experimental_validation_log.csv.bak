@@ -1,0 +1,156 @@
+Timestamp,Mode,Event,Intervention_Type,Reward_Score,Time_to_Reengage,Notes
+2026-09-16 23:13:01,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-16 23:14:12,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-16 23:14:46,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 00:15:25,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 00:17:39,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 00:20:20,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 00:20:20,Baseline,Calibration Completed,N/A,,,
+2026-09-24 00:20:22,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 00:20:29,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 00:20:30,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,9.24,0.76,User looked at hint
+2026-09-24 00:20:32,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 00:20:35,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 00:20:35,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,9.78,0.22,User looked at hint
+2026-09-24 00:20:39,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:20:45,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 00:20:47,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:20:48,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:20:55,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 00:21:22,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 00:21:23,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 00:21:24,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 00:21:27,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 00:21:30,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 00:21:37,Baseline,Calibration Reset by User,N/A,,,
+2026-09-24 00:21:44,Baseline,Calibration Completed,N/A,,,
+2026-09-24 00:22:06,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 00:22:06,Baseline,Intervention Engaged,Hint: Take a Breath,9.93,0.07,User looked at hint
+2026-09-24 00:22:07,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 00:22:08,Baseline,Intervention Engaged,Hint: Take a Breath,9.44,0.56,User looked at hint
+2026-09-24 00:22:09,Baseline,Forced Intervention Triggered,Hint: Decompose Task,,,
+2026-09-24 00:22:15,Baseline,Intervention Engaged,Hint: Decompose Task,4.52,5.48,User looked at hint
+2026-09-24 00:22:16,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 00:22:16,Baseline,Intervention Engaged,Hint: Take a Breath,9.87,0.13,User looked at hint
+2026-09-24 00:22:17,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 00:22:17,Baseline,Intervention Engaged,Hint: Take a Breath,9.65,0.35,User looked at hint
+2026-09-24 00:35:42,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:36:00,Active Scaffolding,Forced Intervention Triggered,Hint: Decompose Task,,,
+2026-09-24 00:36:04,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 00:36:05,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 00:36:05,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:36:06,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:36:06,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:36:07,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 00:36:07,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 00:37:57,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 00:38:05,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 00:38:10,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 01:16:05,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 01:16:05,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 01:16:06,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 01:16:06,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 01:16:07,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 15:46:23,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 15:46:33,Active Scaffolding,Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:46:33,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.94,0.06,User looked at hint
+2026-09-24 15:46:55,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:46:55,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.62,0.38,User looked at hint
+2026-09-24 15:46:59,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:46:59,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.91,0.09,User looked at hint
+2026-09-24 15:47:01,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:47:01,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.99,0.01,User looked at hint
+2026-09-24 15:47:01,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:47:01,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.97,0.03,User looked at hint
+2026-09-24 15:47:02,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:47:02,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.96,0.04,User looked at hint
+2026-09-24 15:47:03,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:47:03,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.96,0.04,User looked at hint
+2026-09-24 15:47:04,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 15:47:04,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.99,0.01,User looked at hint
+2026-09-24 15:47:14,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 15:47:16,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 17:30:17,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:30:37,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 17:30:44,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:31:26,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 17:31:26,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,10.0,0.0,User looked at hint
+2026-09-24 17:31:27,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 17:31:27,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.98,0.02,User looked at hint
+2026-09-24 17:32:38,Baseline,Mode toggled to Baseline,N/A,,,
+2026-09-24 17:32:38,Active Scaffolding,Mode toggled to Active Scaffolding,N/A,,,
+2026-09-24 17:32:40,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 17:32:46,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:33:01,Active Scaffolding,Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 17:33:01,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.88,0.12,User looked at hint
+2026-09-24 17:33:33,Active Scaffolding,Intervention Triggered,Hint: Take a Breath,,,
+2026-09-24 17:33:34,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,8.99,1.01,User looked at hint
+2026-09-24 17:33:36,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 17:33:36,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.96,0.04,User looked at hint
+2026-09-24 17:33:59,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 17:34:05,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:34:28,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 17:34:34,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:42:34,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:42:56,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 17:43:02,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:43:03,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 17:43:09,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:43:14,Active Scaffolding,Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 17:43:14,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,10.0,0.0,User looked at hint
+2026-09-24 17:44:08,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-09-24 17:44:14,Active Scaffolding,Calibration Completed,N/A,,,
+2026-09-24 17:45:02,Active Scaffolding,Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 17:45:02,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,9.86,0.14,User looked at hint
+2026-09-24 17:45:06,Active Scaffolding,Intervention Triggered,Hint: Conceptual Link,,,
+2026-09-24 17:45:06,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,10.0,0.0,User looked at hint
+2026-10-07 23:22:55,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:23:21,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-10-07 23:23:21,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,10.0,0.0,User looked at hint
+2026-10-07 23:23:28,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-10-07 23:23:28,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,10.0,0.0,User looked at hint
+2026-10-07 23:23:33,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:23:38,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:24:24,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:24:30,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:26:27,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-10-07 23:26:27,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,10.0,0.0,User looked at hint
+2026-10-07 23:26:51,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:26:57,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:27:29,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-10-07 23:27:29,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,10.0,0.0,User looked at hint
+2026-10-07 23:28:13,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:28:20,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:29:08,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:29:16,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:30:56,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:31:03,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:31:09,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:31:15,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-07 23:31:55,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-07 23:32:02,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 19:57:57,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 19:59:05,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,,,
+2026-10-15 19:59:08,Active Scaffolding,Forced Intervention Triggered,Hint: Decompose Task,,,
+2026-10-15 19:59:15,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,3.8899999999999997,6.11,User looked at hint
+2026-10-15 19:59:32,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-15 19:59:36,Active Scaffolding,Calibration Reset by User,N/A,,,
+2026-10-15 19:59:44,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 20:05:32,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 20:08:30,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 20:12:27,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 20:22:06,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 21:05:02,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 21:05:26,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-10-15 21:05:26,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,10.0,0.0,User looked at hint
+2026-10-15 21:40:48,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 21:43:39,Baseline,Mode toggled to Baseline,N/A,,,
+2026-10-15 21:53:04,Active Scaffolding,Calibration Completed,N/A,,,
+2026-10-15 22:03:33,Active Scaffolding,Calibration Completed,N/A,,,
+2026-12-07 16:22:40,Active Scaffolding,Calibration Completed,N/A,,,
+2026-12-07 16:23:36,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-12-07 16:23:37,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,9.32,0.68,User looked at hint
+2026-12-07 16:23:42,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-12-07 16:23:43,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,8.43,1.57,User looked at hint
+2026-12-07 16:24:24,Active Scaffolding,Intervention Triggered,Hint: Decompose Task,,,
+2026-12-07 16:24:24,Active Scaffolding,Intervention Engaged,Hint: Decompose Task,10.0,0.0,User looked at hint

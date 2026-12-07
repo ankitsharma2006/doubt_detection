@@ -1,0 +1,74 @@
+Timestamp,Mode,Event,Intervention_Type,Reward_Score,Time_to_Reengage,Participant_ID,Predicted_State,Actual_State,Correct
+2026-10-02 17:44:44,Active Scaffolding,Mode toggled to Active Scaffolding,,0.7,27.0,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:44:55,Active Scaffolding,Forced Intervention Triggered,Hint: Decompose Task,0.44,12.0,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:45:08,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,0.35,,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:45:21,Active Scaffolding,Calibration Completed,,0.74,14.6,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:45:27,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,,10.2,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:45:34,Active Scaffolding,Mode toggled to Active Scaffolding,,0.85,18.5,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:45:40,Active Scaffolding,Calibration Completed,,,,S10,Neutral,Neutral,True
+2026-10-02 17:45:51,Active Scaffolding,Calibration Reset by User,,,,S10,Neutral,Neutral,True
+2026-10-02 17:45:59,Active Scaffolding,Calibration Completed,,,,S10,Neutral,Neutral,True
+2026-10-02 17:46:03,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,,,S10,Neutral,Neutral,True
+2026-10-02 17:46:09,Active Scaffolding,Mode toggled to Active Scaffolding,,,18.4,S10,Neutral,Neutral,True
+2026-10-02 17:46:17,Baseline,Mode toggled to Baseline,,0.62,,S10,Neutral,Neutral,True
+2026-10-02 17:46:18,Baseline,Intervention Engaged,Hint: Decompose Task,,11.1,S10,Neutral,Neutral,True
+2026-10-02 17:46:22,Baseline,Calibration Completed,,,4.1,S10,Neutral,Neutral,True
+2026-10-02 17:46:35,Baseline,Calibration Completed,,,13.7,S10,Neutral,Neutral,True
+2026-10-02 17:46:38,Baseline,Mode toggled to Baseline,,,,S10,Neutral,Neutral,True
+2026-10-02 17:46:46,Baseline,Intervention Engaged,Hint: Decompose Task,,16.6,S10,Neutral,Neutral,True
+2026-10-02 17:46:50,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,S10,Neutral,Neutral,True
+2026-10-02 17:46:57,Baseline,Mode toggled to Baseline,,0.54,,S10,Neutral,Neutral,True
+2026-10-02 17:47:05,Baseline,Calibration Completed,,,,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:47:08,Baseline,Mode toggled to Baseline,,0.68,,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:47:18,Baseline,Calibration Reset by User,,0.78,,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:47:22,Active Scaffolding,Mode toggled to Active Scaffolding,,0.41,,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:47:24,Active Scaffolding,Calibration Completed,,0.19,4.2,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:47:26,Baseline,Mode toggled to Baseline,,0.57,13.3,S10,Neutral,Unresolved Doubt,False
+2026-10-02 17:47:30,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,18.5,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:47:42,Baseline,Calibration Reset by User,,0.76,113.3,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:47:49,Baseline,Intervention Engaged,Hint: Take a Breath,0.8,12.1,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:47:52,Baseline,Mode toggled to Baseline,,0.73,29.6,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:05,Baseline,Forced Intervention Triggered,Hint: Conceptual Link,,47.3,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:07,Baseline,Forced Intervention Triggered,Hint: Conceptual Link,,11.1,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:10,Active Scaffolding,Mode toggled to Active Scaffolding,,0.7,52.0,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:16,Baseline,Mode toggled to Baseline,,0.79,,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:23,Baseline,Calibration Reset by User,,0.53,12.1,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:36,Baseline,Forced Intervention Triggered,Hint: Conceptual Link,0.56,,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:39,Baseline,Mode toggled to Baseline,,0.64,9.6,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:43,Baseline,Intervention Engaged,Hint: Take a Breath,0.7,35.7,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:48:49,Baseline,Intervention Engaged,Hint: Take a Breath,,25.2,S10,Neutral,Drift / Droop (Off-task),False
+2026-10-02 17:48:59,Baseline,Calibration Completed,,,21.0,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:49:03,Baseline,Calibration Reset by User,,0.33,,S10,Neutral,Neutral,True
+2026-10-02 17:49:23,Baseline,Intervention Engaged,Hint: Conceptual Link,,,S10,Neutral,Neutral,True
+2026-10-02 17:49:39,Active Scaffolding,Mode toggled to Active Scaffolding,,0.89,,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:49:40,Baseline,Mode toggled to Baseline,,,7.2,S10,Productive Struggle,Neutral,False
+2026-10-02 17:50:04,Baseline,Calibration Completed,,,,S10,Neutral,Neutral,True
+2026-10-02 17:50:12,Baseline,Intervention Engaged,Hint: Conceptual Link,0.76,9.9,S10,Neutral,Neutral,True
+2026-10-02 17:50:15,Baseline,Calibration Completed,,0.35,,S10,Neutral,Neutral,True
+2026-10-02 17:50:28,Active Scaffolding,Mode toggled to Active Scaffolding,,,51.8,S10,Neutral,Neutral,True
+2026-10-02 17:50:34,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,0.17,,S10,Neutral,Neutral,True
+2026-10-02 17:50:41,Active Scaffolding,Mode toggled to Active Scaffolding,,0.38,27.8,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:50:44,Active Scaffolding,Intervention Engaged,Hint: Take a Breath,0.68,36.3,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:50:52,Active Scaffolding,Calibration Completed,,0.65,34.3,S10,Unresolved Doubt,Unresolved Doubt,True
+2026-10-02 17:50:58,Active Scaffolding,Forced Intervention Triggered,Hint: Take a Breath,0.27,,S10,Neutral,Neutral,True
+2026-10-02 17:51:10,Active Scaffolding,Calibration Reset by User,,0.47,11.7,S10,Productive Struggle,Neutral,False
+2026-10-02 17:51:14,Baseline,Mode toggled to Baseline,,0.18,,S10,Neutral,Neutral,True
+2026-10-02 17:51:18,Baseline,Calibration Completed,,0.1,,S10,Neutral,Neutral,True
+2026-10-02 17:51:21,Baseline,Calibration Completed,,0.55,20.4,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:51:49,Baseline,Forced Intervention Triggered,Hint: Decompose Task,0.7,16.6,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:51:55,Baseline,Intervention Engaged,Hint: Decompose Task,0.27,22.8,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:52:01,Baseline,Intervention Engaged,Hint: Decompose Task,,,S10,Drift / Droop (Off-task),Drift / Droop (Off-task),True
+2026-10-02 17:52:08,Baseline,Forced Intervention Triggered,Hint: Take a Breath,,,S10,Neutral,Neutral,True
+2026-10-02 17:52:14,Active Scaffolding,Mode toggled to Active Scaffolding,,0.06,,S10,Neutral,Neutral,True
+2026-10-02 17:52:30,Active Scaffolding,Intervention Engaged,Hint: Conceptual Link,0.65,,S10,Neutral,Neutral,True
+2026-10-02 17:52:44,Active Scaffolding,Mode toggled to Active Scaffolding,,,,S10,Neutral,Neutral,True
+2026-10-02 17:52:49,Active Scaffolding,Mode toggled to Active Scaffolding,,0.39,,S10,Neutral,Neutral,True
+2026-10-02 17:52:52,Active Scaffolding,Forced Intervention Triggered,Hint: Conceptual Link,0.44,,S10,Neutral,Neutral,True
+2026-10-02 17:53:14,Baseline,Mode toggled to Baseline,,,,S10,Neutral,Neutral,True
+2026-10-02 17:53:22,Baseline,Calibration Completed,,,,S10,Neutral,Neutral,True
+2026-10-02 17:53:34,Baseline,Calibration Reset by User,,,,S10,Neutral,Neutral,True
+2026-10-02 17:54:19,Baseline,Calibration Reset by User,,0.69,,S10,Neutral,Neutral,True
+2026-10-02 17:54:26,Baseline,Intervention Engaged,Hint: Decompose Task,,10.0,S10,Neutral,Neutral,True
+2026-10-02 17:54:33,Baseline,Calibration Completed,,,7.6,S10,Neutral,Neutral,True
+2026-10-02 17:54:39,Active Scaffolding,Mode toggled to Active Scaffolding,,,,S10,Neutral,Neutral,True
+2026-10-02 17:54:41,Active Scaffolding,Calibration Completed,,,15.2,S10,Neutral,Neutral,True
